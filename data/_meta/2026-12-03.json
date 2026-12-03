@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-03",
+ "sources": {
+  "twse_prices": "ok",
+  "tpex_prices": "ok",
+  "twse_inst": "ok",
+  "tpex_inst": "ok",
+  "twse_fund": "pending",
+  "tpex_fund": "ok",
+  "twse_margin": "ok",
+  "tpex_margin": "pending"
+ },
+ "rows": 2418,
+ "updated": "2026-12-03T20:31:16.057670+08:00"
+}
