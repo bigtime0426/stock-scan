@@ -6,10 +6,10 @@
   "twse_inst": "ok",
   "tpex_inst": "ok",
   "twse_fund": "pending",
-  "tpex_fund": "pending",
+  "tpex_fund": "ok",
   "twse_margin": "pending",
   "tpex_margin": "pending"
  },
  "rows": 2424,
- "updated": "2026-12-15T17:58:37.823139+08:00"
+ "updated": "2026-12-15T19:22:49.344251+08:00"
 }
