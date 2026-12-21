@@ -5,11 +5,11 @@
   "tpex_prices": "ok",
   "twse_inst": "ok",
   "tpex_inst": "ok",
-  "twse_fund": "pending",
+  "twse_fund": "ok",
   "tpex_fund": "ok",
   "twse_margin": "ok",
   "tpex_margin": "ok"
  },
  "rows": 2429,
- "updated": "2026-12-19T02:48:31.386185+08:00"
+ "updated": "2026-12-21T09:59:04.002988+08:00"
 }
